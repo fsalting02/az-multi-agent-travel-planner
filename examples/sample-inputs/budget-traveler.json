@@ -1,0 +1,91 @@
+{
+  "request_id": "req_20240615_001",
+  "user_profile": {
+    "user_id": "user_12345",
+    "name": "Sarah Chen",
+    "email": "sarah.chen@example.com"
+  },
+  "travel_preferences": {
+    "total_budget": 1200,
+    "currency": "USD",
+    "duration_days": 7,
+    "traveler_count": 1,
+    "travel_dates": {
+      "start_date": "2024-08-15",
+      "end_date": "2024-08-22",
+      "flexible": true,
+      "flexibility_days": 3
+    },
+    "departure_location": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "country": "USA",
+      "airport_code": "LAX"
+    }
+  },
+  "destination_preferences": {
+    "destination_type": ["beach", "coastal", "tropical"],
+    "regions": ["Central America", "Mexico", "Caribbean"],
+    "must_have": [
+      "beach_access",
+      "warm_weather",
+      "budget_friendly",
+      "safe_for_solo_travelers"
+    ],
+    "preferences": [
+      "local_culture",
+      "good_food_scene",
+      "easy_to_navigate",
+      "english_friendly"
+    ],
+    "cannot_have": [
+      "visa_required",
+      "long_connections"
+    ]
+  },
+  "accommodation": {
+    "preference": "hostel_or_budget_hotel",
+    "must_have": [
+      "wifi",
+      "safe_area",
+      "good_reviews"
+    ],
+    "nice_to_have": [
+      "breakfast_included",
+      "kitchen_access",
+      "social_atmosphere"
+    ]
+  },
+  "activity_preferences": {
+    "interests": [
+      "beaches",
+      "snorkeling",
+      "local_food",
+      "cultural_sites",
+      "photography",
+      "nature"
+    ],
+    "pace": "relaxed",
+    "activity_types": {
+      "adventure": 0.2,
+      "cultural": 0.3,
+      "relaxation": 0.4,
+      "dining": 0.1
+    },
+    "special_requirements": []
+  },
+  "constraints": {
+    "dietary_restrictions": [],
+    "mobility_requirements": [],
+    "health_considerations": [],
+    "time_constraints": {
+      "cannot_miss_work": "2024-08-23"
+    }
+  },
+  "additional_notes": "First solo international trip! Looking for somewhere easy and fun with good beaches. Want to experience local culture but also just relax. Budget is pretty tight but can stretch a bit for special experiences.",
+  "metadata": {
+    "submission_timestamp": "2024-06-15T14:30:00Z",
+    "source": "web_interface",
+    "version": "1.0"
+  }
+}

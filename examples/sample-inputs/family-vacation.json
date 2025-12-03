@@ -1,0 +1,123 @@
+{
+  "request_id": "req_20240615_002",
+  "user_profile": {
+    "user_id": "user_67890",
+    "name": "Michael & Jennifer Rodriguez",
+    "email": "rodriguez.family@example.com"
+  },
+  "travel_preferences": {
+    "total_budget": 5500,
+    "currency": "USD",
+    "duration_days": 7,
+    "traveler_count": 4,
+    "traveler_details": [
+      {"name": "Michael", "age": 38, "type": "adult"},
+      {"name": "Jennifer", "age": 36, "type": "adult"},
+      {"name": "Emma", "age": 9, "type": "child"},
+      {"name": "Lucas", "age": 6, "type": "child"}
+    ],
+    "travel_dates": {
+      "start_date": "2024-07-10",
+      "end_date": "2024-07-17",
+      "flexible": false,
+      "flexibility_days": 0,
+      "reason": "school_schedule"
+    },
+    "departure_location": {
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA",
+      "airport_code": "ORD"
+    }
+  },
+  "destination_preferences": {
+    "destination_type": ["family_friendly", "educational", "fun_for_kids"],
+    "regions": ["USA_domestic", "within_4_hours_flight"],
+    "must_have": [
+      "kid_friendly_activities",
+      "safe_environment",
+      "educational_opportunities",
+      "variety_of_activities",
+      "no_long_flights"
+    ],
+    "preferences": [
+      "museums",
+      "interactive_exhibits",
+      "outdoor_activities",
+      "historical_sites",
+      "family_restaurants"
+    ],
+    "cannot_have": [
+      "long_flights",
+      "extreme_heat",
+      "late_night_activities_only"
+    ]
+  },
+  "accommodation": {
+    "preference": "family_hotel_or_vacation_rental",
+    "must_have": [
+      "family_room_or_suite",
+      "pool",
+      "kid_friendly",
+      "safe_area",
+      "close_to_activities"
+    ],
+    "nice_to_have": [
+      "breakfast_included",
+      "kitchen",
+      "game_room",
+      "babysitting_services"
+    ]
+  },
+  "activity_preferences": {
+    "interests": [
+      "museums",
+      "science_centers",
+      "aquariums",
+      "zoos",
+      "historical_sites",
+      "monuments",
+      "parks",
+      "family_shows"
+    ],
+    "pace": "moderate",
+    "activity_types": {
+      "educational": 0.4,
+      "fun_activities": 0.3,
+      "outdoor": 0.2,
+      "relaxation": 0.1
+    },
+    "special_requirements": [
+      "kid_appropriate",
+      "interactive_experiences",
+      "not_too_much_walking",
+      "flexible_schedule"
+    ],
+    "daily_structure": {
+      "morning": "active_learning",
+      "afternoon": "flexible",
+      "evening": "relaxed_family_time"
+    }
+  },
+  "constraints": {
+    "dietary_restrictions": ["vegetarian_options_needed"],
+    "mobility_requirements": [],
+    "health_considerations": ["emma_has_food_allergies_nuts"],
+    "time_constraints": {
+      "first_day": "arrive_by_evening",
+      "last_day": "depart_late_afternoon"
+    },
+    "budget_allocation_preferences": {
+      "accommodation": "willing_to_spend_more",
+      "activities": "moderate",
+      "food": "moderate"
+    }
+  },
+  "additional_notes": "Looking for an educational summer vacation that's fun for the kids. Emma loves science and Lucas loves dinosaurs and animals. Would love to combine learning with fun. Our kids do well with structured activities but also need some downtime. Want to create lasting memories without breaking the bank.",
+  "metadata": {
+    "submission_timestamp": "2024-06-15T16:45:00Z",
+    "source": "web_interface",
+    "version": "1.0",
+    "priority": "standard"
+  }
+}
